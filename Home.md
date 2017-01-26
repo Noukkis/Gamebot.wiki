@@ -4,4 +4,6 @@ Lorsque quelqu'un rejoindra le channel de jeu configuré, celui-ci sera redirig�
 
 Pour configurer le channel de jeu, il faut mp le bot avec _IdDuServeur_ = _IdDuChannelVocal_
 
-Pour fonctionner, le bot nécessite les droits de manager des channels et de changer les utilisateurs de channel 
+Pour fonctionner, le bot nécessite les droits de manager des channels et de changer les utilisateurs de channel
+
+Le programme est a lancé avec le token du bot en argument
